@@ -110,7 +110,7 @@
 		<owlapi.version>4.5.26</owlapi.version>
 		<guava.version>33.2.0-jre</guava.version>
 		<slf4j.version>2.0.11</slf4j.version>
-		<logback.version>1.4.14</logback.version>
+		<logback.version>1.5.35</logback.version>
 		<lib.location>target/lib</lib.location>
 		<maven.repository.id>nexus_deployment</maven.repository.id>
 		<maven.releases.repository>https://artifacts.b2ihealthcare.com/repository/maven-releases</maven.releases.repository>
